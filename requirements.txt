@@ -1,0 +1,14 @@
+kagglehub[pandas-datasets]
+pandas
+numpy 
+pyarrow
+matplotlib
+seaborn
+scipy
+missingno
+mcartest
+scikit-learn
+
+wordcloud
+nltk
+tokenizers
