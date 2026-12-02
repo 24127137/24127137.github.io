@@ -1,15 +1,14 @@
-# See docs at: https://mystmd.org/guide/frontmatter
 version: 1
 project:
   id: 4eb8a9a6-dbfa-480b-a86a-45002da39934
-  title: A jupyter book for Data mining work
-  # description:
-  # keywords: []
-  # authors: []
+  title: Tiền xử lý dữ liệu
   github: https://github.com/24127137/24127137.github.io
-  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+  toc:
+    - file: book/index.md
+    - file: book/00_data_collecting.ipynb
+    - file: book/01_EDA_tabular.ipynb
+    - file: book/02_preprocessing_tabular.ipynb
+    - file: book/06_text_preprocessing.ipynb
+    - file: book/report.md
 site:
   template: book-theme
-  # options:
-  #   favicon: favicon.ico
-  #   logo: site_logo.png
