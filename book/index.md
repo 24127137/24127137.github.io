@@ -1,7 +1,9 @@
 # Tiền xử lý dữ liệu
 
 **Môn học:** Khai thác dữ liệu và ứng dụng
+
 **Họ và tên:** Nguyễn Thanh Trúc 
+
 **MSSV:** 24127137
 
 Báo cáo thực hành khai phá dữ liệu trên 2 bộ dữ liệu:

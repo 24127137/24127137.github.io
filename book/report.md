@@ -1,6 +1,7 @@
 # Báo cáo khai thác dữ liệu và ứng dụng
 
 **Họ và tên:** Nguyễn Thanh Trúc  
+
 **MSSV:** 24127137
 
 # Chương 1. Giới thiệu
