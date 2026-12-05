@@ -8,7 +8,7 @@ project:
     - file: book/00_data_collecting.ipynb
     - file: book/01_EDA_tabular.ipynb
     - file: book/02_preprocessing_tabular.ipynb
-    - file: book/06_text_preprocessing.ipynb
+    - file: book/03_text_preprocessing.ipynb
     - file: book/report.md
 site:
   template: book-theme
